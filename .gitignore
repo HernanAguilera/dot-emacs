@@ -16,3 +16,6 @@ Thumbs.db
 *~
 \#*\#
 .\#*
+
+# Emacs package directory (regenerated automatically)
+elpa/
